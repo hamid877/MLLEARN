@@ -90,12 +90,11 @@ Note: Results apply to the particular split and experiment; they do not establis
 - [x] Random Forest completed
 - [X] Gradient Boosting completed
 - [X] Adaboost completed
+- [X] SVM completed
 ## In Progress
 
 ### Phase 2 — Next Algorithm
 
-
-- [ ] Support Vector Machines
 
 ## Future Phases
 
