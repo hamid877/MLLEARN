@@ -91,6 +91,11 @@ Note: Results apply to the particular split and experiment; they do not establis
 - [X] Gradient Boosting completed
 - [X] Adaboost completed
 - [X] SVM completed
+
+### Phase 3 — Unsupervised Classical Machine Learning
+-[x] kmeans clustering completed
+
+
 ## In Progress
 
 ### Phase 2 — Next Algorithm
