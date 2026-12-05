@@ -94,7 +94,7 @@ Note: Results apply to the particular split and experiment; they do not establis
 
 ### Phase 3 — Unsupervised Classical Machine Learning
 -[x] kmeans clustering completed
-
+-[x] hierarchical clustering completed
 
 ## In Progress
 
