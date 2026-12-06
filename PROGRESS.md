@@ -96,7 +96,7 @@ Note: Results apply to the particular split and experiment; they do not establis
 -[x] kmeans clustering completed
 -[x] hierarchical clustering completed
 -[x] DBSCAN completed
-
+-[x] PCA completed
 ## In Progress
 
 ### Phase 2 — Next Algorithm
