@@ -98,15 +98,19 @@ Note: Results apply to the particular split and experiment; they do not establis
 -[x] DBSCAN completed
 -[x] PCA completed
 -[x] t-SNE completed
-## In Progress
 
-### Phase 2 — Next Algorithm
+### Phase 4 — Evaluation and Reliable ML Experimentation
+-[x] K-fold
+-[x] stratified k-fold
+-[x] multiple eval scores (accuracy, precision, recall, f1) 
+
+
+## In Progress
+- Phase 4 — Evaluation and Reliable ML Experimentation
 
 
 ## Future Phases
 
-- Phase 3 — Unsupervised Learning
-- Phase 4 — Evaluation and Reliable ML Experimentation
 - Phase 5 — Deep Learning with PyTorch
 - Phase 6 — Modern Architectures and Transformers
 
