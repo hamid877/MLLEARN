@@ -103,7 +103,10 @@ Note: Results apply to the particular split and experiment; they do not establis
 -[x] K-fold
 -[x] stratified k-fold
 -[x] multiple eval scores (accuracy, precision, recall, f1) 
-
+-[x] bias variance trade-off
+-[x] generalization
+-[x] regularization
+-[x] gridsearchCV & randomsearch
 
 ## In Progress
 - Phase 4 — Evaluation and Reliable ML Experimentation
