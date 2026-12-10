@@ -108,6 +108,8 @@ Note: Results apply to the particular split and experiment; they do not establis
 -[x] regularization
 -[x] gridsearchCV & randomsearch
 -[x] learning curves
+-[x] classification threshold
+-[x] final evaluation of the models
 
 ## In Progress
 - Phase 4 — Evaluation and Reliable ML Experimentation
