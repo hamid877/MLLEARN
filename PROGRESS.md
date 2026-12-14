@@ -111,8 +111,13 @@ Note: Results apply to the particular split and experiment; they do not establis
 -[x] classification threshold
 -[x] final evaluation of the models
 
+### Phase 5 — Deep Learning
+-[x] initial neural network basics
+
+
+
 ## In Progress
-- Phase 4 — Evaluation and Reliable ML Experimentation
+- Phase 5- Deep Learning
 
 
 ## Future Phases
