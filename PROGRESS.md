@@ -113,7 +113,7 @@ Note: Results apply to the particular split and experiment; they do not establis
 
 ### Phase 5 — Deep Learning
 -[x] initial neural network basics
-
+-[x] Neural network training loop
 
 
 ## In Progress
@@ -121,8 +121,6 @@ Note: Results apply to the particular split and experiment; they do not establis
 
 
 ## Future Phases
-
-- Phase 5 — Deep Learning with PyTorch
 - Phase 6 — Modern Architectures and Transformers
 
 ## Learning Rules
