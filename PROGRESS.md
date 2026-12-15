@@ -114,7 +114,7 @@ Note: Results apply to the particular split and experiment; they do not establis
 ### Phase 5 — Deep Learning
 -[x] initial neural network basics
 -[x] Neural network training loop
-
+-[x] optimizers
 
 ## In Progress
 - Phase 5- Deep Learning
