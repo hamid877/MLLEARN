@@ -116,7 +116,7 @@ Note: Results apply to the particular split and experiment; they do not establis
 -[x] Neural network training loop
 -[x] optimizers
 -[x] pytorch basics
-
+-[x] pytorch complete workflow
 ## In Progress
 - Phase 5- Deep Learning
 
