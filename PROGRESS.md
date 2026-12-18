@@ -117,6 +117,9 @@ Note: Results apply to the particular split and experiment; they do not establis
 -[x] optimizers
 -[x] pytorch basics
 -[x] pytorch complete workflow
+-[x] pytorch handling models
+
+
 ## In Progress
 - Phase 5- Deep Learning
 
