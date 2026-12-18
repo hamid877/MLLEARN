@@ -118,6 +118,8 @@ Note: Results apply to the particular split and experiment; they do not establis
 -[x] pytorch basics
 -[x] pytorch complete workflow
 -[x] pytorch handling models
+-[x] Neural network on a real dataset
+
 
 
 ## In Progress
