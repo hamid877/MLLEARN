@@ -119,7 +119,7 @@ Note: Results apply to the particular split and experiment; they do not establis
 -[x] pytorch complete workflow
 -[x] pytorch handling models
 -[x] Neural network on a real dataset
-
+-[x] Convolutional neural network
 
 
 ## In Progress
