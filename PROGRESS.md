@@ -120,7 +120,7 @@ Note: Results apply to the particular split and experiment; they do not establis
 -[x] pytorch handling models
 -[x] Neural network on a real dataset
 -[x] Convolutional neural network
-
+-[x] improvement of Convolutional neural network
 
 ## In Progress
 - Phase 5- Deep Learning
