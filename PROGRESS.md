@@ -122,6 +122,8 @@ Note: Results apply to the particular split and experiment; they do not establis
 -[x] Convolutional neural network
 -[x] improvement of Convolutional neural network
 -[x] data augmentation in deep learning
+-[x] learning rate introductions
+
 ## In Progress
 - Phase 5- Deep Learning
 
