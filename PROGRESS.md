@@ -123,6 +123,7 @@ Note: Results apply to the particular split and experiment; they do not establis
 -[x] improvement of Convolutional neural network
 -[x] data augmentation in deep learning
 -[x] learning rate introductions
+-[x] learning rate scheduling with pytorch
 
 ## In Progress
 - Phase 5- Deep Learning
