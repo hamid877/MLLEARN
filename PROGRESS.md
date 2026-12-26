@@ -124,7 +124,7 @@ Note: Results apply to the particular split and experiment; they do not establis
 -[x] data augmentation in deep learning
 -[x] learning rate introductions
 -[x] learning rate scheduling with pytorch
-
+-[x] Visualizing CNN Filters and Feature Maps
 ## In Progress
 - Phase 5- Deep Learning
 
